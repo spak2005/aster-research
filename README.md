@@ -6,7 +6,7 @@
 
 [**Open the observatory**](https://aster-research.vercel.app/) &nbsp;·&nbsp; [**Replay the fusion investigation**](https://aster-research.vercel.app/#/research/torax-iterhybrid-fixed-energy-v2) &nbsp;·&nbsp; [**Run your own**](#run-it-yourself)
 
-![TORAX](https://img.shields.io/badge/simulator-TORAX_1.4.3-5ad6e8?labelColor=0b0e14) ![Python](https://img.shields.io/badge/Python-3.12-5ad6e8?labelColor=0b0e14&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-local_API-5ad6e8?labelColor=0b0e14&logo=fastapi&logoColor=white) ![React](https://img.shields.io/badge/React_19-Three.js-5ad6e8?labelColor=0b0e14&logo=react&logoColor=white) ![Replay](https://img.shields.io/badge/replay-no_keys_needed-f2a950?labelColor=0b0e14)
+![TORAX](https://img.shields.io/badge/simulator-TORAX_1.4.3-5ad6e8?labelColor=0b0e14) ![Python](https://img.shields.io/badge/Python-3.12-5ad6e8?labelColor=0b0e14&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-local_API-5ad6e8?labelColor=0b0e14&logo=fastapi&logoColor=white) ![React](https://img.shields.io/badge/React_19-Three.js-5ad6e8?labelColor=0b0e14&logo=react&logoColor=white) ![Replay](https://img.shields.io/badge/replay-no_keys_needed-f2a950?labelColor=0b0e14) ![License](https://img.shields.io/badge/license-MIT-5ad6e8?labelColor=0b0e14)
 
 </div>
 
@@ -215,3 +215,7 @@ python3 scripts/check_public.py
 ## Acknowledgements
 
 Physics by [TORAX](https://github.com/google-deepmind/torax) (Google DeepMind, Apache-2.0); the scenario adapts its ITER-hybrid predictor-corrector example. Interface built on React, Three.js, React Three Fiber and Vite. Design notes: [canonical plan](CANONICAL_PLAN.md) · [build contract](docs/BUILD_CONTRACT.md).
+
+## License
+
+[MIT](LICENSE). TORAX is a separate project under Apache-2.0; its license covers the simulator, not this repository.
